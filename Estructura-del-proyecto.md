@@ -13,12 +13,11 @@
         └── index
         └── ORIG_HEAD
         └── packed-refs
-    └── 📁.github/
-    └── 📁.husky/
-    └── 📁k8s/
-    └── 📁scripts
-        └── deploy.sh
-    └── 📁src
+    └── 📁.github: Define el flujo de trabajo para construir, probar y publicar una imagen Docker automáticamente.
+    └── 📁.husky: Gestionar y configurar hooks de Git.
+    └── 📁k8s: Archivos de configuración para desplegar y gestionar la aplicación en un clúster de Kubernetes
+    └── 📁scripts: Scripts útiles para automatizar tareas del proyecto, como la construcción, despliegue o mantenimiento.
+    └── 📁src: Código fuente de la aplicación.
         └── 📁common
             └── 📁decorators/
             └── 📁enums/
@@ -46,9 +45,9 @@
         └── app.module.ts
         └── main.ts
     └── 📁test/
-    └── .dockerignore
-    └── .env.example
-    └── .eslintignore
+    └── .dockerignore: Lista de archivos y directorios que Docker debe ignorar.
+    └── .env.example: Archivo de ejemplo de variables de entorno para configuración local.
+    └── .eslintignore: Lista de archivos y directorios que eslint debe ignorar.
     └── .eslintrc.js
     └── .gitignore
     └── .npmrc
@@ -67,15 +66,8 @@
 ```
 # Descripción de carpetas y archivos en pensum-backkend
 
-* 📁.github: Define el flujo de trabajo para construir, probar y publicar una imagen Docker automáticamente.
-* 📁.husky: Gestionar y configurar hooks de Git.
-* 📁k8s: Archivos de configuración para desplegar y gestionar la aplicación en un clúster de Kubernetes
-* 📁scripts: Scripts útiles para automatizar tareas del proyecto, como la construcción, despliegue o mantenimiento.
-* 📁src: Código fuente de la aplicación.
-* 📁test: carpeta de pruebas para la aplicación.
-* .dockerignore: Lista de archivos y directorios que Docker debe ignorar.
-* .env.example: Archivo de ejemplo de variables de entorno para configuración local.
-* .eslintignore: Lista de archivos y directorios que eslint debe ignorar.
+
+
 * .eslintrc.js: Configuración de ESLint para el análisis estático del código.
 * .gitignore: Lista de archivos y directorios que Git debe ignorar.
 * .npmrc: Configuración de NPM, como proxies y registries personalizados.
